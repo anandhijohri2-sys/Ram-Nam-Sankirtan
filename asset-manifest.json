@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Ram-Nam-Sankirtan/static/css/main.e6c13ad2.css",
+    "main.js": "/Ram-Nam-Sankirtan/static/js/main.23c0020f.js",
+    "static/js/453.b140057e.chunk.js": "/Ram-Nam-Sankirtan/static/js/453.b140057e.chunk.js",
+    "index.html": "/Ram-Nam-Sankirtan/index.html",
+    "main.e6c13ad2.css.map": "/Ram-Nam-Sankirtan/static/css/main.e6c13ad2.css.map",
+    "main.23c0020f.js.map": "/Ram-Nam-Sankirtan/static/js/main.23c0020f.js.map",
+    "453.b140057e.chunk.js.map": "/Ram-Nam-Sankirtan/static/js/453.b140057e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.23c0020f.js"
+  ]
+}
